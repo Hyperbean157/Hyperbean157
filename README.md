@@ -8,7 +8,7 @@ I build things people use at home: apps, games, and the occasional physical puzz
 
 **A small app studio.** Kids and family apps for iPhone, built with Expo. I run it with a crew of Grok Bot agents: one pitches and designs, one builds, one tests. Nothing ships without my sign-off.
 
-**The House Coffee Club.** A coffee subscription I help run, including the design work for its print pieces.
+**The House Coffee Club.** A monthly snail-mail club I help run with my wife, including the design work for its printed issues and notecards.
 
 ## How I build
 
